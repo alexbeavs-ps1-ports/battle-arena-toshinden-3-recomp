@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Battle Arena Toshinden 3"
+id = "SCES-00700"
+players = 2
+exe = "disc/SCES_007.00"
+disc = "disc/Battle Arena Toshinden 3 (Europe).cue"
+discs = ["disc/Battle Arena Toshinden 3 (Europe).cue"]
+disc_serials = ["SCES-00700"]
+load_address = "0x8010A000"
+entry_pc = "0x80114158"
+text_size = "0x000A8800"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Battle Arena Toshinden 3 (Europe) (Track 1).bin"
+cue_name = "Battle Arena Toshinden 3 (Europe).cue"
+boot_exe = "SCES_007.00"
+known_sizes = [604186464]
+known_md5 = [
+  "ab0a43bb23a5325369f97abeadd78fd3",
+]
+known_sha1 = [
+  "ba0bde9211877942a92c4f7d9d0ee09a5ff76581",
+]
+known_crc32 = [
+  "0e4f0704",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5552.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Battle Arena Toshinden 3 Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 2
+required_disc_fp = "b10ece9c87954ab2809802de18d4ebfd794136a27f9731b601c76789e7f7bdeb"

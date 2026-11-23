@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Battle Arena Toshinden 3",
+    "id": "SCES-00700",
+    "boot_exe": "SCES_007.00"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Europe",
+    "players": 2
+  },
+  "rom_identity": {
+    "cue_name": "Battle Arena Toshinden 3 (Europe).cue",
+    "bin_name": "Battle Arena Toshinden 3 (Europe) (Track 1).bin",
+    "track_counts": [
+      2
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 604186464,
+      "md5": "ab0a43bb23a5325369f97abeadd78fd3",
+      "sha1": "ba0bde9211877942a92c4f7d9d0ee09a5ff76581",
+      "crc32": "0e4f0704"
+    },
+    "disc_fp": "b10ece9c87954ab2809802de18d4ebfd794136a27f9731b601c76789e7f7bdeb"
+  },
+  "exe": {
+    "load_address": "0x8010A000",
+    "entry_pc": "0x80114158",
+    "text_size": "0x000A8800",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 747,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}
